@@ -10,7 +10,7 @@ maintainer. Please do not open public issues for vulnerabilities.
 - **Secret scanning:** gitleaks (pre-commit) + GitHub secret scanning.
 - **SAST:** CodeQL on every push to `main` and weekly (`.github/workflows/codeql.yml`).
 - **Dependencies:** versions are pinned in the lockfile; updates are reviewed and applied by hand.
-- **Secrets:** provided via `.env` (never committed); see `.env.example`.
+- **Secrets:** Keep credentials out of version control. The repository ignores local `.env` files.
 
 For LLM-specific threats (prompt injection, jailbreak, data exfiltration), see
 [`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md).
