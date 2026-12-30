@@ -14,7 +14,8 @@ A static scanner that finds code execution, file access and malformed structure 
 - `docker-compose.yml`: local container setup
 - `docs/`: documentation, architecture diagram source and render, design records
 - `scripts/`: maintenance scripts (release, assets, data)
-- `src/`: library and service source
+- `crates/`: Rust core (parsers, rules, HTTP service), command line and Python bindings
+- `src/`: Python package
 - `tests/`: test suite
 
 Key modules:
